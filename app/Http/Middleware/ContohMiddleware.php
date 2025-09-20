@@ -19,8 +19,4 @@ class ContohMiddleware
         /** @var User|null $user  */
         $user = Auth::user();
     }
-
-    public function isAdmin(){
-        if($user && $user isAdmin)
-    }
 }

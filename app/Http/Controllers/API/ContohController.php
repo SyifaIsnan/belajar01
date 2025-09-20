@@ -16,6 +16,8 @@ class ContohController extends Controller
 
         if(! $validate->fails()){
             return response()->json([
+                'success'=>'false',
+                'error'=> $validate->errors(),
                 
             ]);
         }
